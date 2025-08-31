@@ -1,0 +1,1 @@
+Error: HTTPSConnectionPool(host='api-hyperclova.navercorp.com', port=443): Max retries exceeded with url: /v3/chat-completions/HCX-004 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x107c5e5d0>: Failed to resolve 'api-hyperclova.navercorp.com' ([Errno 8] nodename nor servname provided, or not known)"))
