@@ -1,0 +1,16 @@
+{
+  "generated_files": [
+    "README.md",
+    "ARCHITECTURE.md",
+    "SETUP.md",
+    "USAGE.md"
+  ],
+  "project_stats": {
+    "total_files": 39,
+    "frameworks": [
+      "react"
+    ],
+    "api_endpoints": 0,
+    "components": 12
+  }
+}
